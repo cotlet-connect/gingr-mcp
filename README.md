@@ -104,6 +104,82 @@ python3 gingr_agent.py tools     # list Cotlet.dev tools
 python3 gingr_agent.py serve     # start the stdio MCP server (same as no argument)
 ```
 
+## What you can ask your AI to do in Gingr
+
+These are real jobs Gingr users asked about. Cotlet lets ChatGPT, Claude or any MCP client do them in your own signed-in Gingr account.
+
+### Vaccines and report cards
+
+#### Can ChatGPT or Claude check vaccines in Gingr and list dogs booked soon whose rabies or other immunizations expire or are missing?
+
+Yes. Gingr has immunization reminders and an Expired Vaccinations report on its own. With Cotlet, ChatGPT or Claude reads immunization dates for dogs booked in the next 14 days, lists the owner and reservation date and drafts a reminder for each. Nothing is sent until you say yes.
+
+Ask your agent: "List dogs booked in the next 14 days whose rabies or other immunizations expire or are missing, with owner and reservation date, and draft a reminder for each."
+
+As an API endpoint: Yes. Save the vaccine check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the list of dogs to chase.
+
+#### Which dogs in daycare or boarding today have no report card or photo yet in Gingr?
+
+Yes. With Cotlet, ChatGPT or Claude opens the dogs in your signed-in Gingr account, checks which have no report card or no photo today and lists them by name, so staff can finish before pickup. It changes nothing in Gingr.
+
+Ask your agent: "Which dogs in daycare or boarding today have no report card or no photo yet in Gingr? List them by name so staff can finish before pickup."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every afternoon from n8n, Make or Zapier to send the list to the front desk.
+
+### Arrivals and requests
+
+#### Can AI build one list of today's arrivals and departures in Gingr with feeding and medication notes and alerts?
+
+Yes. Gingr has Quick Check-In for each reservation. With Cotlet, ChatGPT or Claude reads today's reservations in your signed-in Gingr account and gives the front desk one list of arrivals and departures with each dog's feeding notes, medication notes and alerts.
+
+Ask your agent: "List today's expected arrivals and departures in Gingr with each dog's feeding and medication notes and any alert, so the front desk has one list."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it at 6 am from n8n, Make or Zapier to get it in your inbox.
+
+#### Can AI list online reservation requests in Gingr that have waited more than a few hours so I can confirm or decline them?
+
+Yes. With Cotlet, ChatGPT or Claude lists the online reservation requests in your Gingr account that are older than 4 hours and not confirmed, with dates, dog and owner. Confirming or declining a request waits until you say yes.
+
+Ask your agent: "List online reservation requests in Gingr older than 4 hours that are not confirmed, with dates, dog and owner, so I can confirm or decline them."
+
+As an API endpoint: Yes. Save the request list as an endpoint in Cotlet and call it every hour from n8n, Make or Zapier to get an alert when one has waited too long.
+
+#### Can AI prepare tomorrow's medication list and feeding changes for boarders in Gingr?
+
+Yes. Gingr has a Medication report. With Cotlet, ChatGPT or Claude reads it for tomorrow in your signed-in Gingr account and gives you a list by dog, dose and time, plus the feeding changes for boarders. It changes nothing in Gingr.
+
+Ask your agent: "Prepare tomorrow's medication list from Gingr by dog, dose and time, and the feeding changes for boarders. Change nothing."
+
+As an API endpoint: Yes. Save the list as an endpoint in Cotlet and call it every evening from n8n, Make or Zapier to print or email it for the morning shift.
+
+### Payments and messages
+
+#### Can AI find reservations in Gingr where a deposit or payment does not add up?
+
+Yes. With Cotlet, ChatGPT or Claude reads the transactions in your signed-in Gingr account and lists this week's reservations where a deposit was charged and the balance is still open, or a card was charged twice. It charges and sends nothing.
+
+Ask your agent: "List Gingr reservations from this week where a deposit was charged and the balance is still open, or where a card was charged twice. Send nothing."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every Friday from n8n, Make or Zapier to get the flagged reservations by email.
+
+#### Can AI find clients in Gingr who did not receive our texts or reminders?
+
+Partly. With Cotlet, ChatGPT or Claude reads the message history in your signed-in Gingr account and lists clients opted in to texts whose last reminder shows as failed or who have not replied since the reservation started. What it can see is what Gingr's screens show.
+
+Ask your agent: "List Gingr clients opted in to texts whose last reminder or message shows as failed or has no reply since the reservation started."
+
+As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it every morning from n8n, Make or Zapier to get the list of clients to call.
+
+### Reports and sheets
+
+#### How do I get next month's Gingr boarding and daycare reservations into a Google Sheet?
+
+Yes. Gingr has an API you turn on yourself, but it needs a developer and has no Zapier app. With Cotlet, ChatGPT or Claude reads next month's reservations in your Gingr account and adds one row each with dog, owner, dates, services and total. Nothing is added until you say yes.
+
+Ask your agent: "Put every Gingr boarding and daycare reservation for next month in my Google Sheet with dog, owner, dates, services and total."
+
+As an API endpoint: Yes. Save the reservation read as an endpoint in Cotlet and call it every week from n8n, Make or Zapier to keep the sheet up to date.
+
 ## Questions from Gingr users
 
 **Does Gingr have an API?**
