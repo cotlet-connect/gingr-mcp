@@ -164,7 +164,7 @@ As an API endpoint: Yes. Save the check as an endpoint in Cotlet and call it eve
 
 #### Can AI find clients in Gingr who did not receive our texts or reminders?
 
-Partly. With Cotlet, ChatGPT or Claude reads the message history in your signed-in Gingr account and lists clients opted in to texts whose last reminder shows as failed or who have not replied since the reservation started. What it can see is what Gingr's screens show.
+Partly. With Cotlet, ChatGPT or Claude reads the message history in your signed-in Gingr account and lists clients opted in to texts whose last reminder shows as failed or who have not replied since the reservation started. It cannot see whether a text reached the client's phone. What it can see is what Gingr's screens show.
 
 Ask your agent: "List Gingr clients opted in to texts whose last reminder or message shows as failed or has no reply since the reservation started."
 
